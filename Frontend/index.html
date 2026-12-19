@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log-In</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="{{ url_for('static', filename='js/script.js') }}" defer></script>
+</head>
+
+<body>
+
+    <header class="top-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Alternar tema">
+            <span id="themeSymbol">☼</span>
+        </button>
+
+        <button class="logon-button" id="logOnButton" type="button">
+            Log On
+        </button>
+    </header>
+
+    <main class="page-main">
+
+        <section class="login-card" aria-labelledby="loginTitle">
+
+            <h1 id="loginTitle">Log-In</h1>
+
+            <p class="subtitle">Faça login para continuar</p>
+
+            <form id="loginForm">
+
+                <label class="sr-only" for="name">Name</label>
+                <input
+                    id="name"
+                    name="name"
+                    type="text"
+                    placeholder="Name"
+                    autocomplete="username"
+                    required
+                >
+
+                <label class="sr-only" for="password">Password</label>
+                <input
+                    id="password"
+                    name="password"
+                    type="password"
+                    placeholder="Password"
+                    autocomplete="current-password"
+                    required
+                >
+
+                <button class="submit-button" type="submit">
+                    Entrar
+                </button>
+
+                <p
+                    class="form-message"
+                    id="formMessage"
+                    role="status"
+                    aria-live="polite"
+                ></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <span class="footer-line"></span>
+
+        <p>
+            Made by <strong>Pedro Julio Coran</strong>
+        </p>
+
+        <span class="footer-line"></span>
+
+    </footer>
+
+</body>
+</html>
